@@ -1,0 +1,7 @@
+- insert:
+    - id: match-center
+      name: dsh-match-center
+      config:
+        defaultPreviewMinutes: 30
+        liveRefreshSeconds: 20
+        scanDays: 14

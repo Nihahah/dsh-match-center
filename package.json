@@ -1,0 +1,52 @@
+{
+  "name": "dsh-match-center",
+  "version": "1.0.0",
+  "description": "关注足球球队的赛事中心：赛前预告、实时比分、比赛事件与完场总结。",
+  "type": "module",
+  "license": "MIT",
+  "author": "Nihahah",
+  "homepage": "https://github.com/Nihahah/dsh-match-center#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nihahah/dsh-match-center.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Nihahah/dsh-match-center/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "football",
+    "soccer",
+    "sports",
+    "match-center"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}

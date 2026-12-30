@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Match center",
+    "description": "Follow football teams from the left sidebar entry Matches to see pre-match previews, live scores and match events, and full-time summaries. Previews start 30 minutes before kickoff by default; data comes from ESPN's public API and needs network access. Other sports can be added through the provider layer."
+  }
+}
